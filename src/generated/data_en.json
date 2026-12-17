@@ -1,0 +1,109 @@
+{
+  "language": "en",
+  "fps": 30,
+  "duration": 63.33,
+  "durationInFrames": 1900,
+  "phrases": [],
+  "scenes": [
+    {
+      "id": 0,
+      "startFrame": 0,
+      "endFrame": 95
+    },
+    {
+      "id": 1,
+      "startFrame": 95,
+      "endFrame": 190
+    },
+    {
+      "id": 2,
+      "startFrame": 190,
+      "endFrame": 285
+    },
+    {
+      "id": 3,
+      "startFrame": 285,
+      "endFrame": 380
+    },
+    {
+      "id": 4,
+      "startFrame": 380,
+      "endFrame": 475
+    },
+    {
+      "id": 5,
+      "startFrame": 475,
+      "endFrame": 570
+    },
+    {
+      "id": 6,
+      "startFrame": 570,
+      "endFrame": 665
+    },
+    {
+      "id": 7,
+      "startFrame": 665,
+      "endFrame": 760
+    },
+    {
+      "id": 8,
+      "startFrame": 760,
+      "endFrame": 855
+    },
+    {
+      "id": 9,
+      "startFrame": 855,
+      "endFrame": 950
+    },
+    {
+      "id": 10,
+      "startFrame": 950,
+      "endFrame": 1045
+    },
+    {
+      "id": 11,
+      "startFrame": 1045,
+      "endFrame": 1140
+    },
+    {
+      "id": 12,
+      "startFrame": 1140,
+      "endFrame": 1235
+    },
+    {
+      "id": 13,
+      "startFrame": 1235,
+      "endFrame": 1330
+    },
+    {
+      "id": 14,
+      "startFrame": 1330,
+      "endFrame": 1425
+    },
+    {
+      "id": 15,
+      "startFrame": 1425,
+      "endFrame": 1520
+    },
+    {
+      "id": 16,
+      "startFrame": 1520,
+      "endFrame": 1615
+    },
+    {
+      "id": 17,
+      "startFrame": 1615,
+      "endFrame": 1710
+    },
+    {
+      "id": 18,
+      "startFrame": 1710,
+      "endFrame": 1805
+    },
+    {
+      "id": 19,
+      "startFrame": 1805,
+      "endFrame": 1900
+    }
+  ]
+}
